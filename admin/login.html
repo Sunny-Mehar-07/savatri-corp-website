@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | SAVATRI CORP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <div class="login-brand">
+      <div class="brand-mark">SC</div>
+      <div>
+        <strong>SAVATRI CORP</strong>
+        <small>Admin Control Panel</small>
+      </div>
+    </div>
+
+    <h1>Sign In</h1>
+    <p class="sub">Restricted access for authorised SAVATRI CORP sales &amp; management staff.</p>
+
+    <div class="alert error" id="loginAlert" role="alert"></div>
+
+    <form id="loginForm" autocomplete="off">
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" required placeholder="Enter admin username" autofocus>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required placeholder="Enter admin password">
+      </div>
+      <button class="btn btn-primary btn-block" id="loginBtn" type="submit">Secure Login</button>
+    </form>
+
+    <div class="login-footer">
+      <a href="/">← Back to Website</a>
+      <span>Balewadi, Pune</span>
+    </div>
+  </main>
+
+  <script src="/admin/js/login.js" defer></script>
+</body>
+</html>

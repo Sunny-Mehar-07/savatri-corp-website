@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+*.local.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Database (never commit customer data)
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite*
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db

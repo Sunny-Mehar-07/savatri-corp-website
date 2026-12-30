@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiries Dashboard | SAVATRI CORP Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <div class="brand-mark">SC</div>
+        <div>
+          <strong>SAVATRI CORP</strong>
+          <small>Enquiry Management Console</small>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="admin-chip" id="adminUsernameChip">Signed in</span>
+        <a class="btn btn-outline btn-sm" href="/" target="_blank" rel="noopener">View Website ↗</a>
+        <button class="btn btn-gold btn-sm" id="logoutBtn" type="button">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <div>
+        <h1>Customer Enquiries</h1>
+        <p>Manage walk-in and online enquiry submissions captured via the official SAVATRI CORP form.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button class="btn btn-outline" id="refreshBtn" type="button">Refresh</button>
+        <button class="btn btn-primary" id="exportCsvBtn" type="button">Export CSV ↓</button>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" aria-label="Enquiry statistics">
+      <div class="kpi-card highlight">
+        <div class="kpi-label">Total Enquiries</div>
+        <div class="kpi-value" id="statTotal">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">New Enquiries</div>
+        <div class="kpi-value" id="statNew">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Contacted</div>
+        <div class="kpi-value" id="statContacted">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Site Visits</div>
+        <div class="kpi-value" id="statSiteVisit">0</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Today</div>
+        <div class="kpi-value" id="statToday">0</div>
+      </div>
+    </section>
+
+    <!-- Search, Filter & Table Panel -->
+    <section class="panel">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <input id="searchInput" type="search" placeholder="Search name, mobile, email, enquiry no...">
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="">All Statuses</option>
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Site Visit">Site Visit</option>
+            <option value="Negotiation">Negotiation</option>
+            <option value="Closed">Closed</option>
+            <option value="Archived">Archived</option>
+          </select>
+          <select id="areaFilter" aria-label="Filter by carpet area">
+            <option value="">All Configurations</option>
+            <option value="865">2 BHK (865 sq.ft.)</option>
+            <option value="1255">3 BHK (1,255 sq.ft.)</option>
+          </select>
+        </div>
+        <button class="btn btn-outline btn-sm" id="clearFiltersBtn" type="button">Clear Filters</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Enquiry No.</th>
+              <th>Customer Name</th>
+              <th>Mobile No.</th>
+              <th>Email</th>
+              <th>Config</th>
+              <th>Source</th>
+              <th>Date &amp; Time</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="enquiriesTableBody">
+            <tr>
+              <td colspan="9" class="empty-state">Loading enquiries...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <span id="paginationSummary">Showing 0 enquiries</span>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-outline btn-sm" id="prevPageBtn" type="button">← Previous</button>
+          <button class="btn btn-outline btn-sm" id="nextPageBtn" type="button">Next →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Enquiry Detail & Office Use Only Modal -->
+  <div class="modal-backdrop" id="detailModalBackdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="detailName">Customer Details</h2>
+          <small id="detailMeta">—</small>
+        </div>
+        <button class="modal-close" id="detailCloseBtn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body" id="detailBody">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="modal-foot">
+        <button class="btn btn-danger btn-sm" id="deleteEnquiryBtn" type="button">Delete Enquiry</button>
+        <div style="display:flex;gap:10px;">
+          <button class="btn btn-outline btn-sm" id="detailCancelBtn" type="button">Close</button>
+          <button class="btn btn-primary btn-sm" id="saveEnquiryBtn" type="button">Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="adminToast" role="status"></div>
+
+  <script src="/admin/js/dashboard.js" defer></script>
+</body>
+</html>

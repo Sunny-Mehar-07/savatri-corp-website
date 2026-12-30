@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAVATRI CORP — Premium 2 & 3 BHK residences in Balewadi, Pune. Three-side-open design, balconies, landscaped amenities, and interactive 3D architectural visualization.">
+  <meta name="theme-color" content="#12261f">
+  <title>SAVATRI CORP | A New Perspective on Luxury Living — Balewadi, Pune</title>
+
+  <!-- Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Interactive Map (Leaflet) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+
+  <!-- SAVATRI CORP Design System -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       LUXURY PRELOADER
+       ======================================================================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-monogram"><span>SC</span></div>
+    <div class="preloader-brand">SAVATRI CORP</div>
+    <div class="preloader-line"></div>
+  </div>
+
+  <!-- ========================================================================
+       MANDATORY PERMANENT TOP CONTACT BAR (ALWAYS VISIBLE, NEVER HIDDEN)
+       ======================================================================== -->
+  <div class="permanent-topbar" role="region" aria-label="Direct sales contact">
+    <div class="topbar-inner">
+      <div class="topbar-location">
+        <strong>Balewadi, Pune</strong> &nbsp;·&nbsp; Premium 2 &amp; 3 BHK Residences
+      </div>
+      <div class="topbar-contact-group">
+        <span class="topbar-label">Call / WhatsApp</span>
+        <a class="topbar-phone" href="tel:+918839424924" aria-label="Call +91 88394 24924">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+91 88394 24924</span>
+        </a>
+        <a class="topbar-wa" href="https://wa.me/918839424924?text=Hello%2C%20I%20am%20interested%20in%20SAVATRI%20CORP%20Balewadi." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2a9.93 9.93 0 0 0-8.49 15.1L2 22l5.05-1.48A9.93 9.93 0 1 0 12.04 2Zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.15-.29.3-.13.59.17.29.75 1.24 1.61 2 1.11.98 2.04 1.29 2.33 1.43.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       STICKY LUXURY NAVIGATION
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="SAVATRI CORP Home">
+        <div class="brand-mark"><span>SC</span></div>
+        <div class="brand-text">
+          <strong>SAVATRI CORP</strong>
+          <small>Balewadi · Pune</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#location">Location</a>
+        <a href="#plans">Floor Plans</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm" type="button" data-open-enquiry data-enquiry-source="Header Enquire Now">
+          Enquire Now
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         A. CINEMATIC 3D BUILDING HERO SECTION
+         ====================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-fallback-bg" id="heroFallbackBg"></div>
+      <div class="hero-canvas-wrap">
+        <canvas id="heroThreeCanvas" aria-label="Interactive 3D architectural visualization of SAVATRI CORP twin residential wings"></canvas>
+      </div>
+      <div class="hero-scrim"></div>
+      <div class="illustrative-badge">Illustrative 3D Concept Visualization</div>
+
+      <div class="hero-overlay">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">A Signature Address · Balewadi, Pune</div>
+          <div class="hero-brand-kicker">SAVATRI CORP</div>
+          <h1>A New Perspective on Luxury Living.</h1>
+          <p class="hero-lead">
+            Thoughtfully planned 2 &amp; 3 BHK residences across two wings — crafted around three-side-open layouts, generous balconies, natural cross ventilation, and landscaped living in Balewadi, Pune.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-gold" href="#plans">Explore Residences</a>
+            <button class="btn btn-outline-light" type="button" data-open-enquiry data-enquiry-source="Hero Schedule a Visit">
+              Schedule a Visit
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>2 &amp; 3 BHK</strong>
+              <span>865 &amp; 1,255 sq.ft. Carpet*</span>
+            </div>
+            <div class="hero-metric">
+              <strong>2 Wings</strong>
+              <span>Residential Development</span>
+            </div>
+            <div class="hero-metric">
+              <strong>3-Side Open</strong>
+              <span>Design Concept</span>
+            </div>
+          </div>
+
+          <div class="scene-controls" aria-label="3D view controls">
+            <span class="scene-hint">Drag to Rotate 3D</span>
+            <button class="scene-btn active" type="button" data-scene-view="hero">Elevation</button>
+            <button class="scene-btn" type="button" data-scene-view="courtyard">Courtyard</button>
+            <button class="scene-btn" type="button" data-scene-view="aerial">Aerial</button>
+            <button class="scene-btn" type="button" id="sceneMoodBtn">Twilight View</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         B. PROJECT OVERVIEW
+         ====================================================================== -->
+    <section class="section" id="overview">
+      <div class="wrap overview-grid">
+        <div class="overview-visual">
+          <div class="overview-frame">
+            <img src="assets/tower-detail.jpg" alt="Illustrative facade detail showing three-side-open corner balconies" loading="lazy">
+          </div>
+          <div class="overview-float-card">
+            <strong> 2-3 BHK-Style</strong>
+            <span>Select adjacent homes planned to be combinable, subject to final approved configuration.</span>
+          </div>
+          <p class="overview-caption">Illustrative architectural visualization for presentation purposes.</p>
+        </div>
+
+        <div class="overview-copy">
+          <div class="eyebrow">Project Overview</div>
+          <h2>Discover SAVATRI CORP.</h2>
+          <p>
+            SAVATRI CORP brings together spacious home layouts, thoughtful planning, and convenient access to the everyday destinations of Balewadi, Baner, and Hinjewadi.
+          </p>
+          <p>
+            Set across two residential wings, the architectural concept emphasises three-side-open residences, cross ventilation, balconies to maximum rooms, and naturally lit common areas designed for unhurried everyday living.
+          </p>
+
+          <div class="overview-stats">
+            <div class="overview-stat">
+              <strong>865</strong>
+              <span>2 BHK Carpet sq.ft.*</span>
+            </div>
+            <div class="overview-stat">
+              <strong>1,255</strong>
+              <span>3 BHK Carpet sq.ft.*</span>
+            </div>
+            <div class="overview-stat">
+              <strong>Balewadi</strong>
+              <span>Pune Address</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="button" data-open-enquiry data-enquiry-source="Overview Request Details">
+            Request Details
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         C. PROJECT HIGHLIGHTS
+         ====================================================================== -->
+    <section class="section ivory-section" id="highlights">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">The SAVATRI CORP Difference</div>
+          <h2>Designed around the way you live.</h2>
+          <p>Thoughtful architectural planning details and neighbourhood conveniences come together to create a refined everyday experience.</p>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <span class="highlight-num">01 / Planning</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Three-Side-Open Homes</h3>
+            <p>Design concept prioritises natural daylight, privacy, and an unmistakable sense of openness across living spaces.</p>
+          </article>
+
+          <article class="highlight-card">
+            <span class="highlight-num">02 / Wellness</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+            </div>
+            <h3>Cross Ventilation</h3>
+            <p>Cross-ventilated apartment planning encourages fresh natural airflow throughout the day in line with the design concept.</p>
+          </article>
+
+          <article class="highlight-card">
+            <span class="highlight-num">03 / Outdoor Living</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M3 12h18M5 19h14M5 19v-6a7 7 0 0 1 14 0v6"/></svg>
+            </div>
+            <h3>Generous Balconies</h3>
+            <p>Balconies planned to maximum rooms, extending interiors outward into breezy private sit-out spaces.</p>
+          </article>
+
+          <article class="highlight-card">
+            <span class="highlight-num">04 / Flexibility</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+            <h3>Flexible Living Spaces</h3>
+            <p>Select adjacent residences can be combined into a larger 4.5 BHK-style home, subject to final approved configuration.</p>
+          </article>
+
+          <article class="highlight-card">
+            <span class="highlight-num">05 / Arrival</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6"/></svg>
+            </div>
+            <h3>Premium Entrance</h3>
+            <p>Welcoming entrance lobby detailing and carefully considered naturally lit common areas across both wings.</p>
+          </article>
+
+          <article class="highlight-card">
+            <span class="highlight-num">06 / Location</span>
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Strategic Balewadi Address</h3>
+            <p>Close to Balewadi High Street, Baner, and key employment destinations across western Pune.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         D. FLOOR PLANS
+         ====================================================================== -->
+    <section class="section" id="plans">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Residences &amp; Layouts</div>
+          <h2>Find the space that fits.</h2>
+          <p>Explore our 2 BHK and 3 BHK configurations. Click either layout preview to enlarge the illustrative concept schematic.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <div class="plan-preview" data-view-plan="2bhk" role="button" tabindex="0" aria-label="Enlarge 2 BHK floor plan concept">
+              <img src="assets/floorplan-2bhk.svg" alt="Illustrative 2 BHK concept layout — 865 sq.ft. carpet area" loading="lazy">
+              <span class="plan-zoom-tag">Click to Enlarge ↗</span>
+            </div>
+            <div class="plan-body">
+              <span class="plan-tag">Spacious Residence</span>
+              <h3>2 BHK Apartment</h3>
+              <p>A well-planned home for modern everyday living, featuring a generous living-dining zone, balconies, and private bedroom spaces.</p>
+              <div class="plan-specs">
+                <div class="plan-spec"><strong>865 sq.ft.</strong><span>Carpet Area*</span></div>
+                <div class="plan-spec"><strong>1 Car</strong><span>Parking*</span></div>
+                <div class="plan-spec"><strong>3-Side</strong><span>Open Concept</span></div>
+              </div>
+              <div class="plan-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-view-plan="2bhk">View Floor Plan</button>
+                <button class="btn btn-outline-dark btn-sm" type="button" data-open-enquiry data-enquiry-source="2 BHK Plan Enquiry" data-prefill-area="865">Request Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-preview" data-view-plan="3bhk" role="button" tabindex="0" aria-label="Enlarge 3 BHK floor plan concept">
+              <img src="assets/floorplan-3bhk.svg" alt="Illustrative 3 BHK concept layout — 1,255 sq.ft. carpet area" loading="lazy">
+              <span class="plan-zoom-tag">Click to Enlarge ↗</span>
+            </div>
+            <div class="plan-body">
+              <span class="plan-tag">More Room to Grow</span>
+              <h3>3 BHK Apartment</h3>
+              <p>Additional room for family, remote work, and hosting — with expansive balconies and three-side-open cross-ventilated planning.</p>
+              <div class="plan-specs">
+                <div class="plan-spec"><strong>1,255 sq.ft.</strong><span>Carpet Area*</span></div>
+                <div class="plan-spec"><strong>1 Car</strong><span>Parking in Offer*</span></div>
+                <div class="plan-spec"><strong>4 - 5 BHK*</strong><span>Combinable Option</span></div>
+              </div>
+              <div class="plan-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-view-plan="3bhk">View Floor Plan</button>
+                <button class="btn btn-outline-dark btn-sm" type="button" data-open-enquiry data-enquiry-source="3 BHK Plan Enquiry" data-prefill-area="1255">Request Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-disclaimer">
+          *Carpet areas and parking follow the supplied investment offer sheet. Schematics shown above are illustrative concept diagrams (not to scale) and do not depict exact room dimensions. Please confirm unit-specific areas, final allotment, and official architectural drawings with the sales team.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         E. PRICING, PAYMENT PLANS & EMI CALCULATOR
+         ====================================================================== -->
+    <section class="section dark-section" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Investment Opportunity</div>
+          <h2>Make your move to Balewadi.</h2>
+          <p>Indicative offer figures shared for SAVATRI CORP. Toggle between the 50% and 30% down payment options below.</p>
+        </div>
+
+        <div class="pricing-controls">
+          <div class="plan-tabs" role="tablist" aria-label="Payment plan options">
+            <button class="plan-tab active" type="button" data-plan="50" role="tab" aria-selected="true">50% Down Payment</button>
+            <button class="plan-tab" type="button" data-plan="30" role="tab" aria-selected="false">30% Down Payment</button>
+          </div>
+          <div class="pricing-badge" id="pricingBadge">50% DP · Balance on CLP</div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="price-table" aria-label="SAVATRI CORP indicative pricing table">
+            <thead>
+              <tr>
+                <th>Unit Type</th>
+                <th>Carpet Area</th>
+                <th>Market Price</th>
+                <th>Offer Price</th>
+                <th id="dpHeading">50% Down Payment</th>
+                <th>Balance Payment</th>
+                <th>Total Benefit</th>
+              </tr>
+            </thead>
+            <tbody id="priceRows">
+              <tr>
+                <td class="unit-cell">2 BHK</td>
+                <td>865 sq.ft.</td>
+                <td class="market-cell">₹1,05,09,750</td>
+                <td class="offer-cell">₹88,74,900</td>
+                <td>₹44,37,450</td>
+                <td>CLP</td>
+                <td class="benefit-cell">₹16,34,850</td>
+              </tr>
+              <tr>
+                <td class="unit-cell">3 BHK</td>
+                <td>1,255 sq.ft.</td>
+                <td class="market-cell">₹1,56,71,813</td>
+                <td class="offer-cell">₹1,34,69,288</td>
+                <td>₹67,34,644</td>
+                <td>CLP</td>
+                <td class="benefit-cell">₹22,02,525</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="section-disclaimer">
+          Offer validity: up to 12th floor. Down payment to be made within one week from confirmation. One car parking per unit. Government taxes — SDR, GST and registration charges — are applicable at actuals. Prices and availability are subject to confirmation.
+        </p>
+
+        <!-- Functional EMI Calculator -->
+        <div class="emi-panel" aria-label="Indicative Home Loan EMI Calculator">
+          <div>
+            <div class="emi-head">
+              <h3>Indicative EMI Calculator</h3>
+              <p>Estimate your monthly home loan instalment based on indicative offer values or custom inputs.</p>
+            </div>
+
+            <div class="emi-presets">
+              <button class="emi-preset active" type="button" data-price="8874900" data-dp="50">2 BHK · 50% DP Offer</button>
+              <button class="emi-preset" type="button" data-price="9342000" data-dp="30">2 BHK · 30% DP Offer</button>
+              <button class="emi-preset" type="button" data-price="13469288" data-dp="50">3 BHK · 50% DP Offer</button>
+              <button class="emi-preset" type="button" data-price="14146988" data-dp="30">3 BHK · 30% DP Offer</button>
+            </div>
+
+            <div class="emi-field">
+              <div class="emi-field-top">
+                <label for="emiPrice">Property Value</label>
+                <output id="emiPriceOut">₹88,74,900</output>
+              </div>
+              <input id="emiPrice" type="range" min="5000000" max="20000000" step="50000" value="8874900">
+            </div>
+
+            <div class="emi-field">
+              <div class="emi-field-top">
+                <label for="emiDown">Down Payment</label>
+                <output id="emiDownOut">50% (₹44,37,450)</output>
+              </div>
+              <input id="emiDown" type="range" min="10" max="75" step="5" value="50">
+            </div>
+
+            <div class="emi-field">
+              <div class="emi-field-top">
+                <label for="emiRate">Interest Rate</label>
+                <output id="emiRateOut">8.50% p.a.</output>
+              </div>
+              <input id="emiRate" type="range" min="6.5" max="12" step="0.05" value="8.5">
+            </div>
+
+            <div class="emi-field">
+              <div class="emi-field-top">
+                <label for="emiYears">Loan Duration</label>
+                <output id="emiYearsOut">20 years</output>
+              </div>
+              <input id="emiYears" type="range" min="5" max="30" step="1" value="20">
+            </div>
+          </div>
+
+          <div class="emi-result-card">
+            <div class="emi-monthly-label">Estimated Monthly EMI</div>
+            <div class="emi-monthly-value" id="emiMonthly">₹38,510</div>
+
+            <div class="emi-bar" aria-hidden="true">
+              <div class="emi-bar-principal" id="emiBarPrincipal" style="width: 48%"></div>
+              <div class="emi-bar-interest" id="emiBarInterest" style="width: 52%"></div>
+            </div>
+
+            <div class="emi-breakdown">
+              <div class="emi-row"><span>Loan Amount (Principal)</span><strong id="emiLoanAmount">₹44,37,450</strong></div>
+              <div class="emi-row"><span>Total Interest Payable</span><strong id="emiTotalInterest">₹48,05,050</strong></div>
+              <div class="emi-row"><span>Total Payment (Principal + Interest)</span><strong id="emiTotalPayable">₹92,42,500</strong></div>
+            </div>
+
+            <p class="emi-note">Illustrative calculation only. Actual loan eligibility, tenure, and interest rates depend on your lending bank. Taxes and statutory charges are extra.</p>
+            <button class="btn btn-primary" style="width:100%" type="button" data-open-enquiry data-enquiry-source="EMI Calculator CTA">
+              Book a Site Visit
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         F. LIFESTYLE AMENITIES (All 9 Supplied Amenities)
+         ====================================================================== -->
+    <section class="section" id="amenities">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Everyday Lifestyle</div>
+          <h2>Spaces to unwind and connect.</h2>
+          <p>A curated selection of lifestyle amenities described in the supplied SAVATRI CORP project information.</p>
+        </div>
+
+        <div class="amenities-grid">
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-gym.jpg" alt="Illustrative gymnasium overlooking landscaped gardens" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Gymnasium</h3>
+              <p>A dedicated space for your daily fitness routine.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-garden.jpg" alt="Illustrative rooftop gazebo and landscaped terrace at twilight" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Rooftop Gazebo</h3>
+              <p>A relaxed setting to pause and enjoy the outdoors.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/tower-exterior.jpg" alt="Illustrative landscaped garden courtyard podium" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Landscaped Garden</h3>
+              <p>Green pockets for a refreshing break amidst nature.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-play-area.jpg" alt="Illustrative children's play area in landscaped courtyard garden" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Children’s Play Area</h3>
+              <p>A dedicated space for little ones to play and explore.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-hall.jpg" alt="Illustrative multi-purpose community hall and banquet lounge" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Multi-Purpose Hall</h3>
+              <p>A shared indoor venue for celebrations and community gatherings.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-parking.jpg" alt="Illustrative visitor parking court and drop-off bay" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Visitor Parking</h3>
+              <p>Added convenience for visiting friends and family.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-yoga.jpg" alt="Illustrative tranquil yoga and meditation pavilion" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Yoga &amp; Meditation Zone</h3>
+              <p>A calm corner thoughtfully set aside for mindful moments.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-yoga.jpg" alt="Illustrative peaceful spiritual sanctuary alcove" loading="lazy" style="object-position: right center;">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Spiritual Sanctuary</h3>
+              <p>A quiet, serene space designed for peaceful reflection.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card">
+            <div class="amenity-media">
+              <img src="assets/amenity-lobby.jpg" alt="Illustrative double-height luxury entrance lobby" loading="lazy">
+              <span class="amenity-badge">Illustrative View</span>
+            </div>
+            <div class="amenity-body">
+              <h3>Entrance Lobby</h3>
+              <p>A warm, refined arrival experience for residents and guests.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         G. IMMERSIVE GALLERY & LIGHTBOX
+         ====================================================================== -->
+    <section class="section ivory-section" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">A Closer Look</div>
+          <h2>Architecture in perspective.</h2>
+          <p>Click any image to view in full-screen lightbox. All visuals below are illustrative architectural visualizations representing the SAVATRI CORP aesthetic.</p>
+        </div>
+
+        <div class="gallery-filters" role="group" aria-label="Filter gallery images">
+          <button class="gallery-filter active" type="button" data-filter="all">All Views</button>
+          <button class="gallery-filter" type="button" data-filter="architecture">Architecture</button>
+          <button class="gallery-filter" type="button" data-filter="interiors">Interiors</button>
+          <button class="gallery-filter" type="button" data-filter="amenities">Amenities</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item featured" data-category="architecture" data-title="Twin Residential Wings — Golden Hour" data-subtitle="Illustrative architectural elevation concept">
+            <img src="assets/tower-exterior.jpg" alt="Illustrative exterior elevation of the two residential wings at golden hour" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Architecture</small>
+              <strong>Twin Residential Wings</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="architecture" data-title="Corner Balcony Detail" data-subtitle="Illustrative three-side-open facade concept">
+            <img src="assets/tower-detail.jpg" alt="Illustrative angled facade and balcony detail" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Architecture</small>
+              <strong>Balcony &amp; Facade Detail</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="interiors" data-title="Living & Dining Opening to Balcony" data-subtitle="Illustrative residence interior concept">
+            <img src="assets/interior-living.jpg" alt="Illustrative luxury living room opening to green balcony" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Interiors</small>
+              <strong>Living &amp; Balcony View</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="interiors" data-title="Master Bedroom Suite" data-subtitle="Illustrative serene bedroom interior concept">
+            <img src="assets/interior-bedroom.jpg" alt="Illustrative serene master bedroom with balcony access" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Interiors</small>
+              <strong>Master Bedroom</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="interiors" data-title="Contemporary Modular Kitchen" data-subtitle="Illustrative kitchen concept in ivory & forest green">
+            <img src="assets/interior-kitchen.jpg" alt="Illustrative contemporary modular kitchen" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Interiors</small>
+              <strong>Modern Kitchen</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="amenities" data-title="Grand Entrance Lobby" data-subtitle="Illustrative double-height lobby concept">
+            <img src="assets/amenity-lobby.jpg" alt="Illustrative luxury double-height entrance lobby" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Amenities</small>
+              <strong>Entrance Lobby</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="amenities" data-title="Rooftop Gazebo & Garden Terrace" data-subtitle="Illustrative twilight lifestyle terrace">
+            <img src="assets/amenity-garden.jpg" alt="Illustrative rooftop sky gazebo and landscaped garden" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Amenities</small>
+              <strong>Rooftop Gazebo &amp; Garden</strong>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="amenities" data-title="Fitness Gymnasium" data-subtitle="Illustrative residents' fitness studio">
+            <img src="assets/amenity-gym.jpg" alt="Illustrative residential fitness gymnasium" loading="lazy">
+            <div class="gallery-overlay">
+              <small>Amenities</small>
+              <strong>Gymnasium</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         H. LOCATION & CONNECTIVITY
+         ====================================================================== -->
+    <section class="section" id="location">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Well-Connected Living</div>
+          <h2>Close to what matters in Balewadi.</h2>
+          <p>Indicative travel times supplied for key destinations around Balewadi, with convenient access to Baner and Hinjewadi.</p>
+        </div>
+
+        <div class="location-grid">
+          <div>
+            <div class="places-list">
+              <div class="place-row">
+                <div><span>Balewadi High Street</span><small>Dining &amp; Leisure</small></div>
+                <b>4 mins</b>
+              </div>
+              <div class="place-row">
+                <div><span>Westside, Baner</span><small>Shopping Destination</small></div>
+                <b>7 mins</b>
+              </div>
+              <div class="place-row">
+                <div><span>Manipal Hospitals, Baner</span><small>Healthcare</small></div>
+                <b>7 mins</b>
+              </div>
+              <div class="place-row">
+                <div><span>Jupiter Hospital</span><small>Healthcare</small></div>
+                <b>7 mins</b>
+              </div>
+              <div class="place-row">
+                <div><span>The Orchid Hotel Pune</span><small>Hospitality</small></div>
+                <b>8 mins</b>
+              </div>
+              <div class="place-row">
+                <div><span>Mahalunge Balewadi Stadium</span><small>Sports Landmark</small></div>
+                <b>9 mins</b>
+              </div>
+            </div>
+
+            <div class="address-box">
+              <div>
+                <strong>Balewadi, Pune</strong>
+                <p>S. No. 29/7/1, Balewadi, Tal. Haveli, District Pune, Maharashtra.</p>
+              </div>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Balewadi%2C+Pune%2C+Maharashtra" target="_blank" rel="noopener">
+                Google Maps Directions ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div id="balewadiMap" aria-label="Interactive neighborhood map of Balewadi, Pune"></div>
+            <div class="map-footer">
+              <span>Approximate neighbourhood location · Balewadi, Pune</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Balewadi%2C+Pune%2C+Maharashtra" target="_blank" rel="noopener" style="color:var(--forest);font-weight:700;">Open Map ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         I. CONTACT SECTION
+         ====================================================================== -->
+    <section class="section ivory-section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-person-card">
+          <div class="eyebrow" style="color:var(--gold-bright);">Direct Contact</div>
+          <h3>SAVATRI CORP</h3>
+          <p>Reach out directly on Call or WhatsApp for floor plans, current offer availability, and a site visit at Balewadi, Pune.</p>
+
+          <div class="contact-detail-row">
+            <span>Call / WhatsApp</span>
+            <a href="tel:+918839424924">+91 88394 24924</a>
+          </div>
+          <div class="contact-detail-row">
+            <span>Project Location</span>
+            <strong>Balewadi, Pune, Maharashtra</strong>
+          </div>
+
+          <div class="contact-btn-row">
+            <a class="btn btn-gold btn-sm" href="tel:+918839424924">Call Now</a>
+            <a class="btn btn-whatsapp btn-sm" href="https://wa.me/918839424924?text=Hello%2C%20I%20would%20like%20details%20about%20SAVATRI%20CORP%20Balewadi." target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-cta-box">
+          <div class="eyebrow">Let’s Connect</div>
+          <h2>Take the next step towards your new home.</h2>
+          <p>Fill out the quick enquiry form below and send your preferred residence details directly on WhatsApp.</p>
+
+          <ul class="contact-trust-list">
+            <li>2 BHK (865 sq.ft.) &amp; 3 BHK (1,255 sq.ft.) carpet area options*</li>
+            <li>50% &amp; 30% down payment offer details up to 12th floor*</li>
+            <li>Guided walkthrough of plans and Balewadi site location</li>
+            <li>Instant WhatsApp enquiry with reference number</li>
+          </ul>
+
+          <div class="hero-cta-row">
+            <button class="btn btn-primary" type="button" data-open-enquiry data-enquiry-source="Contact Section Enquiry">
+              Open Enquiry Form
+            </button>
+            <button class="btn btn-outline-dark" type="button" data-open-enquiry data-enquiry-source="Contact Get in Touch">
+              Get in Touch
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-float" href="https://wa.me/918839424924?text=Hello%2C%20I%20am%20interested%20in%20SAVATRI%20CORP%20Balewadi." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2a9.93 9.93 0 0 0-8.49 15.1L2 22l5.05-1.48A9.93 9.93 0 1 0 12.04 2Zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.15-.29.3-.13.59.17.29.75 1.24 1.61 2 1.11.98 2.04 1.29 2.33 1.43.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ========================================================================
+       LIGHTBOX (GALLERY & FLOOR PLANS)
+       ======================================================================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox-frame">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <span id="lightboxSub"></span>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- ========================================================================
+       OFFICIAL SAVATRI CORP ENQUIRY FORM POPUP MODAL
+       Faithfully mirrors every section & field of the supplied printed form
+       ======================================================================== -->
+  <div class="modal-backdrop" id="enquiryModalBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="enquiryModalHeading">
+    <div class="enquiry-modal">
+      <div class="modal-header">
+        <div class="modal-brand-row">
+          <div class="brand-mark"><span>SC</span></div>
+          <div>
+            <h2 id="enquiryModalHeading">SAVATRI CORP</h2>
+            <span>Building a Better Tomorrow · Balewadi, Pune</span>
+          </div>
+        </div>
+        <button class="modal-close" id="enquiryModalClose" type="button" aria-label="Close enquiry form">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="savatriEnquiryForm" novalidate>
+          <input type="hidden" id="form_date" name="form_date">
+          <input type="hidden" id="enquiry_source" name="enquiry_source" value="Auto Popup (5s)">
+          <!-- Anti-bot honeypot -->
+          <div class="sr-only" aria-hidden="true">
+            <label for="website_url">Leave blank</label>
+            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-meta-bar">
+            <span class="form-meta-title">Enquiry Form</span>
+            <div class="form-meta-fields">
+              <span>Date: <strong id="enquiryDisplayDate">—</strong></span>
+              <span>Enquiry No.: <strong>Auto-assigned on submit</strong></span>
+            </div>
+          </div>
+
+          <div class="form-alert" id="enquiryFormAlert" role="alert"></div>
+
+          <!-- Section 1: Customer Details (Simplified) -->
+          <fieldset class="form-fieldset">
+            <legend>Customer Details</legend>
+            <div class="form-grid">
+              <div class="form-field span-2">
+                <label for="customer_name">Full Name <span class="req">*</span></label>
+                <input id="customer_name" name="customer_name" type="text" placeholder="Enter your full name" required maxlength="120" autocomplete="name">
+                <span class="field-error"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="mobile_no">Mobile No. <span class="req">*</span></label>
+                <input id="mobile_no" name="mobile_no" type="tel" placeholder="10-digit mobile number" required maxlength="16" autocomplete="tel">
+                <span class="field-error"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email ID <small style="font-weight:400;color:var(--muted);">(Optional)</small></label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" maxlength="150" autocomplete="email">
+                <span class="field-error"></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Section 2: Residence Preference -->
+          <fieldset class="form-fieldset">
+            <legend>Residence Preference</legend>
+            <div class="form-grid three">
+              <div class="form-field">
+                <label for="preferred_carpet_area">Configuration</label>
+                <select id="preferred_carpet_area" name="preferred_carpet_area">
+                  <option value="">Select configuration</option>
+                  <option value="865">865 sq.ft. (2 BHK)</option>
+                  <option value="1255">1,255 sq.ft. (3 BHK)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="preferred_floor">Preferred Floor</label>
+                <input id="preferred_floor" name="preferred_floor" type="text" placeholder="e.g., Lower / Mid / Up to 12th" maxlength="60">
+              </div>
+
+              <div class="form-field">
+                <label for="budget">Budget</label>
+                <input id="budget" name="budget" type="text" placeholder="e.g., ₹90L – ₹1.4Cr" maxlength="80">
+              </div>
+
+              <div class="form-field span-3">
+                <label for="message">Message / Site Visit Preference</label>
+                <textarea id="message" name="message" placeholder="Preferred date/time for a site visit or any questions..." maxlength="1000"></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-submit-row">
+            <span style="font-size:12px;color:var(--muted);">Or call directly: <a href="tel:+918839424924" style="color:var(--forest);font-weight:700;">+91 88394 24924</a></span>
+            <button class="btn btn-whatsapp" id="enquirySubmitBtn" type="submit">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span>Submit &amp; Send on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Real Server-Confirmed Success State + Direct WhatsApp CTA -->
+        <div class="form-success-panel" id="enquirySuccessPanel" hidden>
+          <div class="form-success-icon">✓</div>
+          <h3>Thank You, <span id="enquirySuccessName">Guest</span></h3>
+          <div class="enquiry-ref-badge" id="enquiryRefBadge">Enquiry No: SC-2026-0001</div>
+          <p id="enquirySuccessMessage" style="max-width:480px;margin:0 auto 24px;color:var(--muted);"></p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a class="btn btn-whatsapp btn-sm" id="enquiryWhatsAppLink" href="https://wa.me/918839424924" target="_blank" rel="noopener">Open WhatsApp Now ↗</a>
+            <button class="btn btn-outline-dark btn-sm" id="enquirySubmitAnother" type="button">Submit Another Enquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       LEGAL MODAL (PRIVACY POLICY & DISCLAIMER)
+       ======================================================================== -->
+  <div class="modal-backdrop" id="legalModalBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="enquiry-modal" style="max-width:620px;">
+      <div class="modal-header">
+        <div class="modal-brand-row">
+          <div>
+            <h2 id="legalModalTitle" style="font-size:24px;">Legal Information</h2>
+          </div>
+        </div>
+        <button class="modal-close" id="legalModalClose" type="button" aria-label="Close legal dialog">&times;</button>
+      </div>
+      <div class="modal-body legal-modal-content" id="legalModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SCRIPTS (Three.js · GSAP + ScrollTrigger · Leaflet · App Modules)
+       ======================================================================== -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+
+  <script src="js/three-scene.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/enquiry-modal.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
